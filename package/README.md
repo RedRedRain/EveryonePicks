@@ -6,7 +6,7 @@ Everyone picks their card at the same time instead of taking turns.
 - Extra picks from other mods work, including nulled cards (NullManager / Root Cards)
 - Someone quitting won't kill the match
 
-All settings live in Mod Options.
+Tweak it from Mod Options.
 
 Not compatible with otDan-PickTimer.
 
